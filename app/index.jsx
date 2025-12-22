@@ -6,7 +6,7 @@ const index = () => {
   const router = useRouter();
   return (
     <View className="flex-1">
-      <Text className="text-5xl font-bold text-black">landing</Text>
+      <Text className="text-[20px] font-bold text-blue-500">landing</Text>
     </View>
   );
 };
