@@ -7,13 +7,13 @@ import "../global.css";
 
 export default function RootLayout() {
   return (
-    <SafeAreaView className="flex-1 bg-blue-200">
+    <SafeAreaView className="flex-1 bg-blue-100">
       <StatusBar style="dark" />
       <Stack
         screenOptions={{
           headerShown: false,
           contentStyle: {
-            backgroundColor: "#bfdbfe",
+            backgroundColor: "#e0e7ff",
             paddingHorizontal: 16,
             paddingVertical: 16,
           },
